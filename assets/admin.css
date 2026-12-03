@@ -1,0 +1,26 @@
+.dale-enterprise-wrap { max-width: 1060px; color: #0a2e44; }
+.dale-enterprise-hero { margin: 20px 0 16px; padding: 24px 30px; border-radius: 16px; background: linear-gradient(135deg, #062033, #0a5260); color: #fff; display: flex; align-items: center; justify-content: space-between; gap: 20px; box-shadow: 0 10px 25px rgba(6, 32, 51, 0.15); }
+.dale-enterprise-hero-content { max-width: 620px; }
+.dale-enterprise-hero h1 { margin: 0 0 4px; color: #fff; font-size: 22px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+.dale-enterprise-hero p { margin: 6px 0 0; color: #d9f6f0; font-size: 13px; line-height: 1.5; }
+.dale-enterprise-mark { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 12px; background: #0d9e80; color: #fff; font-weight: 800; letter-spacing: 0.5px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25); }
+.dale-enterprise-cta-btn { display: inline-flex; align-items: center; gap: 8px; background: #0d9e80; color: #fff !important; text-decoration: none; font-weight: 700; font-size: 13px; padding: 10px 18px; border-radius: 10px; transition: background .2s; border: none; }
+.dale-enterprise-cta-btn:hover { background: #0b8269; color: #fff !important; }
+
+.dale-nav-tabs { display: flex; gap: 8px; margin: 20px 0 0; border-bottom: 2px solid #e2e8f0; padding-bottom: 0; }
+.dale-nav-tab { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; font-size: 14px; font-weight: 600; color: #475569; text-decoration: none; border-radius: 10px 10px 0 0; border: 1px solid transparent; border-bottom: none; background: #f8fafc; transition: all .2s; cursor: pointer; }
+.dale-nav-tab:hover { color: #0d9e80; background: #f1f5f9; }
+.dale-nav-tab.active { color: #0d9e80; background: #fff; border-color: #cbd5e1; border-bottom-color: #fff; margin-bottom: -2px; font-weight: 700; box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.03); }
+.dale-tab-pane { display: none; }
+.dale-tab-pane.active { display: block; }
+
+.dale-enterprise-card { padding: 26px 30px; border: 1px solid #cbd5e1; border-top: none; border-radius: 0 0 16px 16px; background: #fff; box-shadow: 0 8px 24px rgba(10, 46, 68, .04); margin-bottom: 24px; }
+.dale-enterprise-card.standalone { border-top: 1px solid #cbd5e1; border-radius: 16px; margin-top: 20px; }
+.dale-enterprise-status { display: inline-flex; margin: 0 0 18px; padding: 6px 14px; border-radius: 999px; background: #e8f7f4; color: #087c66; font-weight: 600; font-size: 12.5px; }
+.dale-status-item { display: inline-block; margin-right: 18px; margin-bottom: 8px; }
+.dale-plans-banner { margin-bottom: 20px; padding: 14px 18px; border-radius: 12px; background: #f0fdf4; border: 1px solid #bbf7d0; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.dale-plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 16px; }
+.dale-plan-card { border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px; background: #fafcff; display: flex; flex-direction: column; justify-content: space-between; position: relative; }
+.dale-plan-card.featured { border-color: #0d9e80; background: #fff; box-shadow: 0 8px 20px rgba(13, 158, 128, 0.12); }
+.dale-plan-badge { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; }
+.dale-country-pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 12.5px; font-weight: 600; color: #334155; margin: 4px 6px 4px 0; }

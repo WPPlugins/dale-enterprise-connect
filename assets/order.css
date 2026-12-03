@@ -1,0 +1,4 @@
+.dale-meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 16px 0; }
+.dale-meta-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; }
+.dale-meta-title { font-size: 11px; text-transform: uppercase; color: #64748b; font-weight: 700; margin-bottom: 6px; }
+.dale-meta-val { font-size: 15px; color: #0f172a; font-weight: 600; word-break: break-word; }
